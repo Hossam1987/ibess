@@ -1,0 +1,27 @@
+{
+  "name": "bess-market-dashboard-vercel-verified",
+  "version": "1.2.0",
+  "description": "BESS, PCS & MV-Skid Market Intelligence Dashboard \u2014 Vercel verified static build",
+  "private": true,
+  "type": "commonjs",
+  "packageManager": "npm@10.9.2",
+  "engines": {
+    "node": "20.x",
+    "npm": "10.x"
+  },
+  "scripts": {
+    "build": "node build-static.js",
+    "dev": "npx serve .",
+    "start": "npx serve dist",
+    "preview": "npx serve dist"
+  },
+  "keywords": [
+    "bess",
+    "battery-energy-storage",
+    "pcs",
+    "procurement",
+    "dashboard",
+    "market-survey",
+    "vercel"
+  ]
+}
